@@ -1,0 +1,23 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CheapestFlight", "CheapestFlight.pyproj", "{A5D8F8E6-8B4C-4A3D-9F5E-1E2C3D4E5F6A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5D8F8E6-8B4C-4A3D-9F5E-1E2C3D4E5F6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5D8F8E6-8B4C-4A3D-9F5E-1E2C3D4E5F6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6C7D8E9-9A0B-4C1D-8E2F-3F4A5B6C7D8E}
+	EndGlobalSection
+EndGlobal
